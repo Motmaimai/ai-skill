@@ -1,0 +1,51 @@
+{
+  "website-basic": {
+    "skills": [
+      "website-seo",
+      "website-blog",
+      "website-settings",
+      "website-media",
+      "website-contact",
+      "security-audit"
+    ]
+  },
+  "website-business": {
+    "extends": "website-basic",
+    "skills": [
+      "website-analytics",
+      "notification-management",
+      "website-auth"
+    ]
+  },
+  "ecommerce": {
+    "extends": "website-business",
+    "skills": [
+      "payment-webhook"
+    ],
+    "checklist": [
+      "Catalog: SKU, variants, stock, prices",
+      "Orders: totals, lifecycle, stock consistency",
+      "Transactions: audit and reconciliation"
+    ]
+  },
+  "internal-system": {
+    "skills": [
+      "website-auth",
+      "security-audit",
+      "performance-audit",
+      "automated-testing"
+    ],
+    "checklist": [
+      "Activity logs: action, actor, timestamp and retention"
+    ]
+  },
+  "api-only": {
+    "skills": [
+      "api-development",
+      "automated-testing"
+    ],
+    "checklist": [
+      "Authentication, validation, rate limiting and published contracts"
+    ]
+  }
+}
